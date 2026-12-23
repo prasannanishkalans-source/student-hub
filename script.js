@@ -40,3 +40,25 @@ function addTask() {
     taskInput.value = "";
 
 }
+function addSchedule() {
+
+    let day = document.getElementById("dayInput").value;
+    let subject = document.getElementById("subjectInput").value;
+    let time = document.getElementById("timeInput").value;
+
+    if (day === "" || subject === "" || time === "") {
+        alert("Please fill all fields!");
+        return;
+    }
+
+    let schedule = document.createElement("div");
+
+    schedule.textContent = day + " | " + time + " | " + subject;
+
+    document.getElementById("scheduleList").appendChild(schedule);
+
+    document.getElementById("dayInput").value = "";
+    document.getElementById("subjectInput").value = "";
+    document.getElementById("timeInput").value = "";
+
+}
