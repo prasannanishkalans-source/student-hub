@@ -1,12 +1,62 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Hub</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>Welcome to Student Hub</h1>
+    <header>
+        <h1>STUDENT HUB 🎓</h1>
+        <p>Your Personal Student Dashboard</p>
+    </header>
+
+    <nav>
+        <a href="#dashboard">Home</a>
+        <a href="#notes">Notes</a>
+        <a href="#tasks">Tasks</a>
+        <a href="#timetable">Timetable</a>
+    </nav>
+
+    <main>
+
+        <section id="dashboard">
+            <h2>Welcome to Student Hub!</h2>
+            <p>Manage your studies in one place.</p>
+        </section>
+
+        <section class="features">
+
+            <div class="card" id="notes">
+                <h2>📝 Notes</h2>
+                <p>Write and manage your study notes.</p>
+                <button onclick="showMessage('Notes')">Open Notes</button>
+            </div>
+
+            <div class="card" id="tasks">
+                <h2>✅ Tasks</h2>
+                <p>Organize your daily study tasks.</p>
+                <button onclick="showMessage('Tasks')">Open Tasks</button>
+            </div>
+
+            <div class="card" id="timetable">
+                <h2>📅 Timetable</h2>
+                <p>Plan your classes and study schedule.</p>
+                <button onclick="showMessage('Timetable')">Open Timetable</button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Student Hub | Learn. Plan. Achieve.</p>
+    </footer>
+
     <script src="script.js"></script>
 
 </body>
