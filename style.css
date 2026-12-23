@@ -115,6 +115,32 @@ footer {
         display: inline-block;
         margin: 8px;
     }
+    #noteTitle,
+#noteContent {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: Arial;
+}
+
+#noteContent {
+    height: 100px;
+    resize: vertical;
+}
+
+#notesList {
+    margin-top: 20px;
+    text-align: left;
+}
+
+#notesList div {
+    background: #f0f4ff;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 6px;
+}
 
     .card {
         width: 100%;
