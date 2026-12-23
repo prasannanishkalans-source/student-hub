@@ -46,12 +46,15 @@
                 <button onclick="showMessage('Notes')">Open Notes</button>
             </div>
 
-            <div class="card" id="tasks">
-                <h2>✅ Tasks</h2>
-                <p>Organize your daily study tasks.</p>
-                <button onclick="showMessage('Tasks')">Open Tasks</button>
-            </div>
+           <div class="card" id="tasks">
+    <h2>✅ Tasks</h2>
 
+    <input type="text" id="taskInput" placeholder="Enter your task">
+
+    <button onclick="addTask()">Add Task</button>
+
+    <ul id="tasksList"></ul>
+</div>
             <div class="card" id="timetable">
                 <h2>📅 Timetable</h2>
                 <p>Plan your classes and study schedule.</p>
