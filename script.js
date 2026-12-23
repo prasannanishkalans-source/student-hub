@@ -41,6 +41,7 @@ function addTask() {
 
 }
 function addSchedule() {
+    alert("Timetable function is working!");
 
     let day = document.getElementById("dayInput").value;
     let subject = document.getElementById("subjectInput").value;
