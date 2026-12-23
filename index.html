@@ -56,10 +56,18 @@
     <ul id="tasksList"></ul>
 </div>
             <div class="card" id="timetable">
-                <h2>📅 Timetable</h2>
-                <p>Plan your classes and study schedule.</p>
-                <button onclick="showMessage('Timetable')">Open Timetable</button>
-            </div>
+    <h2>📅 Timetable</h2>
+
+    <input type="text" id="dayInput" placeholder="Enter day">
+
+    <input type="text" id="subjectInput" placeholder="Enter subject">
+
+    <input type="time" id="timeInput">
+
+    <button onclick="addSchedule()">Add Schedule</button>
+
+    <div id="scheduleList"></div>
+</div>
 
         </section>
 
