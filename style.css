@@ -255,7 +255,33 @@ button:hover {
     margin: 8px 0;
     border-radius: 8px;
 }
+
 input,
 textarea {
     box-sizing: border-box;
+}
+@media screen and (max-width: 768px) {
+
+    .features {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
 }
