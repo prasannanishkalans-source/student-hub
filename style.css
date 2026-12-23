@@ -160,7 +160,29 @@ footer {
     margin-top: 8px;
     border-radius: 6px;
 }
+    
     .card {
         width: 100%;
     }
+}
+#dayInput,
+#subjectInput,
+#timeInput {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#scheduleList {
+    margin-top: 15px;
+    text-align: left;
+}
+
+#scheduleList div {
+    background: #f0f4ff;
+    padding: 12px;
+    margin-top: 8px;
+    border-radius: 6px;
 }
