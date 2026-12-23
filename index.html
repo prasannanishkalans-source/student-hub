@@ -30,46 +30,32 @@
         </section>
 
         <section class="features">
-<div class="card" id="notes">
-    <h2>📝 Notes</h2>
 
-    <input type="text" id="noteTitle" placeholder="Enter note title">
+    <div class="card" id="notes">
+        <h2>📝 Notes</h2>
+        <input type="text" id="noteTitle" placeholder="Enter note title">
+        <textarea id="noteContent" placeholder="Write your notes here..."></textarea>
+        <button onclick="addNote()">Save Note</button>
+        <div id="notesList"></div>
+    </div>
 
-    <textarea id="noteContent" placeholder="Write your notes here..."></textarea>
+    <div class="card" id="tasks">
+        <h2>✅ Tasks</h2>
+        <input type="text" id="taskInput" placeholder="Enter your task">
+        <button onclick="addTask()">Add Task</button>
+        <ul id="tasksList"></ul>
+    </div>
 
-    <button onclick="addNote()">Save Note</button>
+    <div class="card" id="timetable">
+        <h2>📅 Timetable</h2>
+        <input type="text" id="dayInput" placeholder="Enter day">
+        <input type="text" id="subjectInput" placeholder="Enter subject">
+        <input type="time" id="timeInput">
+        <button onclick="addSchedule()">Add Schedule</button>
+        <div id="scheduleList"></div>
+    </div>
 
-    <div id="notesList"></div>
-</div>
-                <h2>📝 Notes</h2>
-                <p>Write and manage your study notes.</p>
-                <button onclick="showMessage('Notes')">Open Notes</button>
-            </div>
-
-           <div class="card" id="tasks">
-    <h2>✅ Tasks</h2>
-
-    <input type="text" id="taskInput" placeholder="Enter your task">
-
-    <button onclick="addTask()">Add Task</button>
-
-    <ul id="tasksList"></ul>
-</div>
-            <div class="card" id="timetable">
-    <h2>📅 Timetable</h2>
-
-    <input type="text" id="dayInput" placeholder="Enter day">
-
-    <input type="text" id="subjectInput" placeholder="Enter subject">
-
-    <input type="time" id="timeInput">
-
-    <button onclick="addSchedule()">Add Schedule</button>
-
-    <div id="scheduleList"></div>
-</div>
-
-        </section>
+</section>
 
     </main>
 
