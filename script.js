@@ -1,1 +1,3 @@
-console.log("Welcome to Student Hub!");
+function showMessage(feature) {
+    alert("Welcome to Student Hub " + feature + "!");
+}
